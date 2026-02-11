@@ -1,0 +1,9 @@
+{
+  "name": "basic",
+  "tasks": [
+    {"pid": "A", "arrival": 0, "burst": 8},
+    {"pid": "B", "arrival": 1, "burst": 4},
+    {"pid": "C", "arrival": 2, "burst": 9},
+    {"pid": "D", "arrival": 3, "burst": 5}
+  ]
+}

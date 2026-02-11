@@ -1,0 +1,34 @@
+{
+  "name": "io_demo",
+  "tasks": [
+    {
+      "pid": "A",
+      "arrival": 0,
+      "phases": [
+        {"type": "cpu", "duration": 3},
+        {"type": "io", "duration": 4},
+        {"type": "cpu", "duration": 2}
+      ]
+    },
+    {
+      "pid": "B",
+      "arrival": 1,
+      "phases": [
+        {"type": "cpu", "duration": 2},
+        {"type": "io", "duration": 3},
+        {"type": "cpu", "duration": 3}
+      ],
+      "weight": 1200
+    },
+    {
+      "pid": "C",
+      "arrival": 2,
+      "phases": [
+        {"type": "cpu", "duration": 1},
+        {"type": "io", "duration": 2},
+        {"type": "cpu", "duration": 4}
+      ],
+      "class": "interactive"
+    }
+  ]
+}

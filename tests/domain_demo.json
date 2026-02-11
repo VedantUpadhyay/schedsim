@@ -1,0 +1,57 @@
+{
+  "name": "domain_demo",
+  "tasks": [
+    {
+      "pid": "UI1",
+      "arrival": 0,
+      "kind": "interactive",
+      "phases": [
+        {"type": "cpu", "duration": 2},
+        {"type": "io", "duration": 8},
+        {"type": "cpu", "duration": 1},
+        {"type": "io", "duration": 6},
+        {"type": "cpu", "duration": 1}
+      ]
+    },
+    {
+      "pid": "UI2",
+      "arrival": 1,
+      "kind": "io",
+      "phases": [
+        {"type": "cpu", "duration": 1},
+        {"type": "io", "duration": 7},
+        {"type": "cpu", "duration": 1},
+        {"type": "io", "duration": 7},
+        {"type": "cpu", "duration": 2}
+      ]
+    },
+    {
+      "pid": "UI3",
+      "arrival": 3,
+      "kind": "interactive",
+      "phases": [
+        {"type": "cpu", "duration": 2},
+        {"type": "io", "duration": 9},
+        {"type": "cpu", "duration": 2}
+      ]
+    },
+    {
+      "pid": "B0",
+      "arrival": 0,
+      "kind": "batch",
+      "burst": 22
+    },
+    {
+      "pid": "B1",
+      "arrival": 2,
+      "kind": "batch",
+      "burst": 18
+    },
+    {
+      "pid": "B2",
+      "arrival": 4,
+      "kind": "batch",
+      "burst": 16
+    }
+  ]
+}

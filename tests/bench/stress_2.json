@@ -1,0 +1,19 @@
+{
+  "name": "stress_2",
+  "tasks": [
+    {"pid": "C0", "arrival": 0, "burst": 150, "nice": 9},
+    {"pid": "C1", "arrival": 0, "burst": 135, "nice": 10},
+    {"pid": "C2", "arrival": 0, "burst": 122, "nice": 11},
+    {"pid": "C3", "arrival": 1, "burst": 112, "nice": 12},
+    {"pid": "C4", "arrival": 2, "burst": 98, "nice": 13},
+    {"pid": "C5", "arrival": 3, "burst": 88, "nice": 14},
+    {"pid": "C6", "arrival": 4, "burst": 80, "nice": 15},
+    {"pid": "I1", "arrival": 5, "nice": -13, "phases": [{"type": "cpu", "duration": 2}, {"type": "io", "duration": 14}, {"type": "cpu", "duration": 2}, {"type": "io", "duration": 14}, {"type": "cpu", "duration": 2}]},
+    {"pid": "I2", "arrival": 7, "nice": -11, "phases": [{"type": "cpu", "duration": 1}, {"type": "io", "duration": 10}, {"type": "cpu", "duration": 1}, {"type": "io", "duration": 10}, {"type": "cpu", "duration": 1}]},
+    {"pid": "I3", "arrival": 9, "nice": -10, "phases": [{"type": "cpu", "duration": 2}, {"type": "io", "duration": 17}, {"type": "cpu", "duration": 2}]},
+    {"pid": "I4", "arrival": 11, "nice": -9, "phases": [{"type": "cpu", "duration": 1}, {"type": "io", "duration": 9}, {"type": "cpu", "duration": 1}, {"type": "io", "duration": 9}, {"type": "cpu", "duration": 1}]},
+    {"pid": "I5", "arrival": 15, "nice": -8, "phases": [{"type": "cpu", "duration": 2}, {"type": "io", "duration": 16}, {"type": "cpu", "duration": 2}]},
+    {"pid": "M1", "arrival": 18, "nice": -1, "phases": [{"type": "cpu", "duration": 6}, {"type": "io", "duration": 11}, {"type": "cpu", "duration": 6}]},
+    {"pid": "B0", "arrival": 35, "burst": 50, "nice": 17}
+  ]
+}

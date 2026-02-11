@@ -1,0 +1,12 @@
+{
+  "name": "mixed_3",
+  "tasks": [
+    {"pid": "C0", "arrival": 0, "burst": 65, "nice": 9},
+    {"pid": "C1", "arrival": 0, "burst": 52, "nice": 12},
+    {"pid": "I1", "arrival": 0, "nice": -12, "phases": [{"type": "cpu", "duration": 1}, {"type": "io", "duration": 11}, {"type": "cpu", "duration": 1}, {"type": "io", "duration": 11}, {"type": "cpu", "duration": 1}]},
+    {"pid": "I2", "arrival": 2, "nice": -10, "phases": [{"type": "cpu", "duration": 2}, {"type": "io", "duration": 13}, {"type": "cpu", "duration": 2}, {"type": "io", "duration": 13}, {"type": "cpu", "duration": 2}]},
+    {"pid": "M1", "arrival": 6, "nice": -3, "phases": [{"type": "cpu", "duration": 4}, {"type": "io", "duration": 12}, {"type": "cpu", "duration": 4}]},
+    {"pid": "M2", "arrival": 12, "nice": -1, "phases": [{"type": "cpu", "duration": 3}, {"type": "io", "duration": 9}, {"type": "cpu", "duration": 5}]},
+    {"pid": "C2", "arrival": 24, "burst": 30, "nice": 14}
+  ]
+}

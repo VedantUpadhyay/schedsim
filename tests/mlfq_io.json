@@ -1,0 +1,53 @@
+{
+  "name": "mlfq_io",
+  "tasks": [
+    {
+      "pid": "I1",
+      "arrival": 0,
+      "nice": -8,
+      "phases": [
+        {"type": "cpu", "duration": 1},
+        {"type": "io", "duration": 3},
+        {"type": "cpu", "duration": 1},
+        {"type": "io", "duration": 3},
+        {"type": "cpu", "duration": 1}
+      ]
+    },
+    {
+      "pid": "I2",
+      "arrival": 1,
+      "nice": -4,
+      "phases": [
+        {"type": "cpu", "duration": 1},
+        {"type": "io", "duration": 2},
+        {"type": "cpu", "duration": 1},
+        {"type": "io", "duration": 2},
+        {"type": "cpu", "duration": 1}
+      ]
+    },
+    {
+      "pid": "C1",
+      "arrival": 0,
+      "nice": 10,
+      "phases": [
+        {"type": "cpu", "duration": 12}
+      ]
+    },
+    {
+      "pid": "C2",
+      "arrival": 0,
+      "nice": 12,
+      "burst": 10
+    },
+    {
+      "pid": "M1",
+      "arrival": 2,
+      "nice": 0,
+      "phases": [
+        {"type": "cpu", "duration": 2},
+        {"type": "io", "duration": 4},
+        {"type": "cpu", "duration": 3}
+      ]
+    }
+  ]
+}

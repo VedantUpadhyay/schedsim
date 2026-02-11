@@ -1,0 +1,7 @@
+{
+  "name": "weighted",
+  "tasks": [
+    {"pid": "A", "arrival": 0, "burst": 20, "weight": 512},
+    {"pid": "B", "arrival": 0, "burst": 20, "weight": 2048}
+  ]
+}

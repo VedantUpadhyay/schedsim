@@ -1,0 +1,12 @@
+{
+  "name": "cpu_heavy_2",
+  "tasks": [
+    {"pid": "C0", "arrival": 0, "burst": 130, "nice": 9},
+    {"pid": "C1", "arrival": 1, "burst": 115, "nice": 10},
+    {"pid": "C2", "arrival": 2, "burst": 100, "nice": 11},
+    {"pid": "C3", "arrival": 3, "burst": 90, "nice": 12},
+    {"pid": "C4", "arrival": 4, "burst": 75, "nice": 13},
+    {"pid": "C5", "arrival": 25, "burst": 60, "nice": 15},
+    {"pid": "I1", "arrival": 8, "nice": -7, "phases": [{"type": "cpu", "duration": 2}, {"type": "io", "duration": 16}, {"type": "cpu", "duration": 2}, {"type": "io", "duration": 16}, {"type": "cpu", "duration": 2}]}
+  ]
+}

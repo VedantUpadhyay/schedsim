@@ -1,0 +1,35 @@
+{
+  "name": "io_mixed",
+  "tasks": [
+    {
+      "pid": "A",
+      "arrival": 0,
+      "phases": [
+        {"type": "cpu", "duration": 2},
+        {"type": "io", "duration": 6},
+        {"type": "cpu", "duration": 2}
+      ]
+    },
+    {
+      "pid": "B",
+      "arrival": 0,
+      "phases": [
+        {"type": "cpu", "duration": 2},
+        {"type": "io", "duration": 5},
+        {"type": "cpu", "duration": 1}
+      ],
+      "weight": 1200
+    },
+    {
+      "pid": "C",
+      "arrival": 0,
+      "burst": 1
+    },
+    {
+      "pid": "D",
+      "arrival": 12,
+      "burst": 2,
+      "class": "background"
+    }
+  ]
+}

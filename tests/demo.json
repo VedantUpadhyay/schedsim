@@ -1,0 +1,13 @@
+{
+  "name": "demo",
+  "tasks": [
+    {"pid": "A", "arrival": 0, "burst": 6},
+    {"pid": "B", "arrival": 2, "burst": 4},
+    {"pid": "C", "arrival": 4, "burst": 7},
+    {"pid": "D", "arrival": 6, "burst": 3},
+    {"pid": "E", "arrival": 7, "burst": 5},
+    {"pid": "F", "arrival": 9, "burst": 4},
+    {"pid": "G", "arrival": 11, "burst": 6},
+    {"pid": "H", "arrival": 13, "burst": 2}
+  ]
+}

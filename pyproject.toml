@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "schedsim"
+version = "0.1.0"
+description = "Linux-inspired CPU scheduling simulator"
+requires-python = ">=3.10"
+
+[project.scripts]
+schedsim = "schedsim.cli:main"
